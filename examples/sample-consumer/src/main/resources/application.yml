@@ -1,0 +1,6 @@
+sepay:
+  webhook:
+    enabled: true
+    auth-mode: hmac-sha256
+    secret: ${SEPAY_WEBHOOK_SECRET:}
+    timestamp-tolerance-seconds: 300
